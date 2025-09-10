@@ -1,0 +1,9 @@
+com/example/batch/writer/PersonItemWriter.class
+com/example/batch/model/Person.class
+com/example/batch/config/BatchConfiguration.class
+com/example/batch/config/DatabaseConfiguration.class
+com/example/batch/controller/BatchController.class
+com/example/batch/config/BatchConfiguration$1.class
+com/example/batch/SpringBatchApplication.class
+com/example/batch/config/JobCompletionNotificationListener.class
+com/example/batch/processor/PersonItemProcessor.class

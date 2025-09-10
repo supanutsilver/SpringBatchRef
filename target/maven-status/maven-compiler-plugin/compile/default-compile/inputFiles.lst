@@ -1,0 +1,8 @@
+/Users/supanutwatcharatunyanugul/CascadeProjects/spring-batch-project/src/main/java/com/example/batch/config/BatchConfiguration.java
+/Users/supanutwatcharatunyanugul/CascadeProjects/spring-batch-project/src/main/java/com/example/batch/config/DatabaseConfiguration.java
+/Users/supanutwatcharatunyanugul/CascadeProjects/spring-batch-project/src/main/java/com/example/batch/model/Person.java
+/Users/supanutwatcharatunyanugul/CascadeProjects/spring-batch-project/src/main/java/com/example/batch/config/JobCompletionNotificationListener.java
+/Users/supanutwatcharatunyanugul/CascadeProjects/spring-batch-project/src/main/java/com/example/batch/SpringBatchApplication.java
+/Users/supanutwatcharatunyanugul/CascadeProjects/spring-batch-project/src/main/java/com/example/batch/processor/PersonItemProcessor.java
+/Users/supanutwatcharatunyanugul/CascadeProjects/spring-batch-project/src/main/java/com/example/batch/controller/BatchController.java
+/Users/supanutwatcharatunyanugul/CascadeProjects/spring-batch-project/src/main/java/com/example/batch/writer/PersonItemWriter.java
